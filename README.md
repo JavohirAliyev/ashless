@@ -1,7 +1,9 @@
 # Ashless
 
+**Live: [ashless.vercel.app](https://ashless.vercel.app)**
+
 An interactive quit-smoking companion built with Next.js 16 (App Router), React 19,
-Tailwind v4 and three.js / react-three-fiber. Landing page plus six working app screens,
+Tailwind v4 and three.js / react-three-fiber. Landing page plus seven working app screens,
 all state kept in the browser.
 
 ```bash
